@@ -27,14 +27,14 @@ data/raw/          original CSVs (never edit)
 src/               config, data, preprocessing, models, evaluate, plots + runnable scripts
 notebooks/         exploration and modelling notebooks
 reports/           generated figures and tables
-docs/              AI-use log, preprocessing justification table
+docs/              
 ```
 
 ## Ethics
 Observational data: results are associations, not causes. Not a tool for labelling students.
 
 ## Authors
-<names>
+ALI NAEEM
 
 ## Data citation
 Cortez, P., & Silva, A. (2008). Using data mining to predict secondary school student
