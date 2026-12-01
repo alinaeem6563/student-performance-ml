@@ -1,0 +1,5 @@
+Model,CV MAE,CV MAE sd,CV RMSE,CV R2,Test MAE,Test RMSE,Test R2,Best params
+Baseline (mean),2.145,0.141,2.643,-0.01,2.42,2.863,-0.0,{}
+Ridge,1.73,0.138,2.196,0.302,2.042,2.494,0.241,{'model__alpha': 100}
+Random Forest,1.716,0.115,2.161,0.32,1.868,2.354,0.324,"{'model__max_depth': None, 'model__min_samples_leaf': 3, 'model__n_estimators': 500}"
+SVR (RBF),1.71,0.119,2.201,0.297,1.942,2.441,0.273,"{'model__C': 1, 'model__epsilon': 0.5, 'model__gamma': 'scale'}"
