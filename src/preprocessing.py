@@ -1,8 +1,3 @@
-"""Preprocessing inside a scikit-learn ColumnTransformer.
-
-Fitted inside a Pipeline, so imputation/scaling/encoding statistics are learned
-ONLY from training folds (no data leakage).
-"""
 import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer

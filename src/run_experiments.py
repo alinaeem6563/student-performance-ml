@@ -1,6 +1,3 @@
-"""MAIN experiment: regression on G3 without G1/G2.
-Run: python -m src.run_experiments [--subject por|mat] [--log-absences]
-Outputs: reports/tables/*.csv and reports/figures/fig4-7*.png"""
 import argparse
 from sklearn.model_selection import train_test_split
 

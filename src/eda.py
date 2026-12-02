@@ -1,5 +1,3 @@
-"""Exploratory data analysis -> figures 1-3 + summary tables.
-Run: python -m src.eda [--subject por|mat]"""
 import argparse
 import pandas as pd
 from src import plots

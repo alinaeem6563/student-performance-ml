@@ -1,6 +1,3 @@
-"""Optional sensitivity experiments (guide section 8.5).
-A: main (no G1/G2)   B: WITH G1/G2 (leakage demo)   C: drop G3==0   D: maths file
-Run: python -m src.sensitivity"""
 import pandas as pd
 from src.config import TAB_DIR
 from src.run_experiments import run

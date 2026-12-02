@@ -1,4 +1,3 @@
-"""Loading data and splitting it into features (X) and target (y)."""
 import pandas as pd
 from src.config import RAW_DIR, SUBJECT_FILES, DEFAULT_SUBJECT, TARGET, DROP_COLS
 

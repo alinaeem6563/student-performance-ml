@@ -1,5 +1,3 @@
-"""Optional pass/fail classification (G3 >= 10), no G1/G2.
-Run: python -m src.classification"""
 import argparse
 import pandas as pd
 from sklearn.metrics import (accuracy_score, confusion_matrix, f1_score,

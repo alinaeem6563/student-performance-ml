@@ -1,4 +1,3 @@
-"""Models and hyperparameter grids (simple -> complex)."""
 from sklearn.dummy import DummyClassifier, DummyRegressor
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.linear_model import LogisticRegression, Ridge

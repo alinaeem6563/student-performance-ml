@@ -1,4 +1,3 @@
-"""Figures: labelled, colour-blind friendly, 300 dpi."""
 import matplotlib
 matplotlib.use("Agg")                    # no display needed
 import matplotlib.pyplot as plt
