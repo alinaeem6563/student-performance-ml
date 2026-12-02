@@ -26,8 +26,7 @@ Outputs: `reports/tables/` and `reports/figures/`. Seed: `RANDOM_STATE = 42` in 
 data/raw/          original CSVs (never edit)
 src/               config, data, preprocessing, models, evaluate, plots + runnable scripts
 notebooks/         exploration and modelling notebooks
-reports/           generated figures and tables
-docs/              
+reports/           generated figures and tables              
 ```
 
 ## Ethics
