@@ -33,7 +33,7 @@ reports/           generated figures and tables
 Observational data: results are associations, not causes. Not a tool for labelling students.
 
 ## Authors
-ALI NAEEM
+ALI NAEEM, Harsh Vora, Prashanth Muthabathula and Trung Le
 
 ## Data citation
 Cortez, P., & Silva, A. (2008). Using data mining to predict secondary school student
